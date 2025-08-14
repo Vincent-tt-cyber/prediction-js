@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#parent {
+  text-align: center;
+  margin-top: 50px;
+}
+#parent > * {
+  margin-bottom: 10px;
+}
+
+#timer {
+  font-size: 24px;
+  font-weight: bold;
+  height: 30px;
+}
+#text {
+  font-size: 18px;
+  font-style: italic;
+  min-height: 60px;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+}
+button:not(.active) {
+  display: none;
+}
+#stop {
+  background-color: #f44336;
+}
+
+.good {
+  color: green;
+}
+.bad {
+  color: red;
+}
